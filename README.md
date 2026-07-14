@@ -16,7 +16,7 @@
 
 <br />
 
-[🚀 Live Demo](#-live-demo) •
+[🚀 Live Demo](https://weatherwise-react-five.vercel.app/) •
 [✨ Features](#-features) •
 [🛠️ Tech Stack](#️-tech-stack) •
 [⚙️ Installation](#️-installation) •
@@ -317,14 +317,21 @@ npm run preview
 
 ## 🚀 Live Demo
 
-🌐 **WeatherWise Live Application**
+<div align="center">
 
-> Live deployment link will be added after deployment.
+### 🌦️ Experience WeatherWise Live
 
-```text
-Coming Soon 🚀
-```
+Search for an Indian city, select a forecast date, and explore real-time weather information.
 
+<br />
+
+### 🚀 [Launch WeatherWise](https://weatherwise-react-five.vercel.app/)
+
+<br />
+
+**Live Application:** https://weatherwise-react-five.vercel.app/
+
+</div>
 ---
 
 ## 🎯 Project Goals
